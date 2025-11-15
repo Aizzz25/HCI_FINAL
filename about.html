@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HCI101</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      background: rgb(214, 201, 250);
+      font-family: 'Times New Roman', Georgia;
+      overflow-x: hidden;
+    }
+
+    .card {
+      border-radius: 15px;
+      overflow: hidden;
+      transition: 0.3s;
+      border: none;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      white-space: 500px;
+      width: 400px;
+      height: max-content;
+    }
+
+    .card img {
+    height: 250px;
+    object-fit: cover;
+  }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 20px rgb(214, 201, 250);
+    }
+
+    .info-btn {
+      border-radius: 30px;
+      padding: 8px 20px;
+    }
+
+    .modal-img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      font-weight: bold;
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    /* HERO SECTION */
+    .hero-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 80px 8%;
+      background: rgb(214, 201, 250);
+    }
+
+    .hero-left h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: #111;
+    }
+    .hero-left h3 {
+      font-size: 1.4rem;
+      color: #080808;
+      font-weight: 400;
+      margin-bottom: 20px;
+    }
+    .hero-left p {
+      font-size: 1rem;
+      color: #080808;
+      max-width: 450px;
+      line-height: 1.6;
+    }
+
+    .hero-left .btn-primary {
+      margin-top: 20px;
+      background: #e4e9ec;
+      border: none;
+      padding: 12px 28px;
+      color: #000;
+      font-weight: 600;
+      border-radius: 6px;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+    .hero-left .btn-primary:hover {
+      opacity: 0.8;
+    }
+
+    .hero-img img {
+      width: 520px;
+      border-radius: 10px;
+    }
+
+    /* FEATURES SECTION */
+    .features-section {
+      padding: 60px 10%;
+      background: rgb(214, 201, 250);
+      display: flex;
+      justify-content: space-between;
+      text-align: center;
+    }
+
+    .feature-box {
+      width: 30%;
+    }
+
+    .feature-box i {
+      font-size: 2rem;
+      color: #4c6ef5;
+      margin-bottom: 15px;
+    }
+
+    .feature-box h4 {
+      font-weight: 600;
+      color: #111;
+    }
+
+    .feature-box p {
+      color: #080808;
+      font-size: 0.95rem;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero-section">
+  <div class="hero-left">
+    <h3>COMPUTER SCIENCE</h3>
+    <h1>Empower Global Connectivity</h1>
+    <p>
+      <b>We transform complex challenges into intelligent digital solutions.
+      We build the connected systems and seamless networks that power modern enterprises. </b>
+    </p>
+    <button class="btn btn-primary" onclick="document.getElementById('features').scrollIntoView({ behavior: 'smooth' });">
+      Learn More
+    </button>
+  </div>
+
+  <div class="hero-img">
+    <img src="images/front.jpg" alt="Research Image">
+  </div>
+</section>
+
+<!-- FEATURES SECTION -->
+<section id="features" class="features-section container py-5">
+<div class="row g-4">
+
+  <!-- CARD 1 -->
+  <div class="col-md-6">
+    <div class="card">
+      <img src="images/img1.jpg" class="card-img-top" alt="Innovative Methods">
+      <div class="card-body text-center">
+        <h5 class="card-title">🤖 The World of Computer Science</h5>
+        <p class="card-text">Computer Science is one of the fastest-growing and most influential fields in the modern world. <br>
+          It blends mathematics, logic, and creativity to design systems, software, and technologies that impact nearly every aspect of daily life.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARD 2 -->
+  <div class="col-md-6">
+    <div class="card">
+      <img src="images/img2.jpg" class="card-img-top" alt="Cutting-Edge Tools">
+      <div class="card-body text-center">
+       
+         <h5 class="card-title">💻 Career Outlook</h5>
+        <p class="card-text">Mobile App Developer <br>
+          Cloud Engineer</br> 
+          Blockchain Developer<br> 
+          Systems Architect<br> 
+          AI Research Scientist<br>
+          IT Project Manager</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARD 3 -->
+  <div class="col-md-6">
+    <div class="card">
+      <img src="images/img3.jpg" class="card-img-top" alt="Expert Team">
+      <div class="card-body text-center">
+        <h5 class="card-title">📊 Specializations in Computer Science</h5>
+        <p class="card-text">AI & Machine Learning – Designing smart systems that think and adapt.<br>
+          Cybersecurity – Safeguarding systems from threats and attacks.<br> 
+          Software Engineering – Building reliable applications and platforms.<br>  
+          Human–Computer Interaction (HCI) – Making technology user-friendly.<br> 
+          Game Development – Creating immersive and interactive experiences.<br>
+          Robotics – Designing intelligent machines.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARD 4 -->
+  <div class="col-md-6">
+    <div class="card">
+      <img src="images/img4.jpg" class="card-img-top" alt="Reliable Outcomes">
+      <div class="card-body text-center">
+         <h5 class="card-title">💡 Benefits of Studying Computer Science</h5>
+       <p class="card-text">Career Flexibility – Work in any industry: healthcare, business, government, education, or entertainment. <br>
+          Job Security – With digital transformation worldwide, computer science skills are always in demand.<br>
+          Creativity & Innovation – Develop apps, games, and new technologies that change how we live.<br>
+          Global Connectivity – Collaborate with people across the world through technology.<br>
+          Research Opportunities – Contribute to advancements in AI, quantum computing, and biotechnology.<br>
+
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARD 5 -->
+  <div class="col-md-6">
+    <div class="card">
+      <img src="images/img5.jpg" class="card-img-top" alt="Data Accuracy">
+      <div class="card-body text-center">
+        <h5 class="card-title">🧩 Core Competencies You’ll Gain</h5>
+        <p class="card-text">Technical Skills – Programming, system design, debugging.<br> 
+          Soft Skills – Leadership, teamwork, and adaptability.<br> 
+          Problem-Solving – Tackling real-world issues with technology.<br> 
+          Project Management – Planning and delivering software solutions.<br> 
+          Innovation – Thinking outside the box to design future tech.<br>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARD 6 -->
+  <div class="col-md-6">
+    <div class="card">
+      <img src="images/img6.jpg" class="card-img-top" alt="User-Friendly Output">
+      <div class="card-body text-center">
+        <h5 class="card-title">📱 Computer Science in Society</h5>
+        <p class="card-text">Medicine: Telemedicine, robotic surgeries, wearable health trackers<br>
+          Business: Online shopping platforms, fintech solutions, supply chain automation<br> 
+          Education: Virtual classrooms, AI tutors, e-learning apps<br> 
+          Environment: Smart energy systems, climate change modeling, green technologies<br> 
+          Transportation: GPS navigation, autonomous vehicles, traffic management systems<br>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARD 7 -->
+  <div class="col-md-6">
+    <div class="card">
+      <img src="images/img7.jpg" class="card-img-top" alt="Efficient Workflow">
+      <div class="card-body text-center">
+        <h5 class="card-title">🔮 The Evolution of Computer Science</h5>
+        <p class="card-text">Quantum Computing – Faster processing power for complex problems.<br> 
+          Artificial Intelligence – Smarter automation and decision-making systems.<br> 
+          Blockchain – Secure digital transactions beyond cryptocurrencies.<br> 
+          Metaverse & Virtual Reality – Immersive digital spaces.<br> 
+          Internet of Things (IoT) – Smarter homes, cities, and workplaces.<br>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARD 8 -->
+  <div class="col-md-6">
+    <div class="card">
+      <img src="images/img8.jpg" class="card-img-top" alt="Continuous Improvement">
+      <div class="card-body text-center">
+        <h5 class="card-title">📜 Student Opportunities</h5>
+        <p class="card-text">Innovation Challenges & Coding Events – Test skills and teamwork.<br>
+          Internships – Gain real-world experience with tech companies.<br> 
+          Research Projects – Work with professors on cutting-edge technologies.<br> 
+          Clubs & Organizations – Join coding clubs, robotics teams, and IT societies.<br> 
+          Certifications – Earn badges in cloud computing, cybersecurity, or AI.<br>
+        </p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</section>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
